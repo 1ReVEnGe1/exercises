@@ -1,0 +1,1 @@
+print(" ".join(sorted([string if ord(string) - 97 % 2 == 0 else string.upper() for string in input("Please eneter a string : ")])))
