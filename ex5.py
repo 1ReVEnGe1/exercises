@@ -14,8 +14,7 @@ class Trip:
         self.train = self.train_validation(train)
         self.origin_city =  self.origin_city_validation(origin_city)
         self.passengers = []
-    
-    
+      
     def train_validation(self, train):
         if not isinstance(train, Train):
             raise Exception("This input is not a train")
@@ -24,7 +23,6 @@ class Trip:
             raise Exception("This train is not available")
         
         return train
-    
     
     def origin_city_validation(self, origin_city):
         if origin_city not in Trip.all_cities:
@@ -69,7 +67,6 @@ class Passenger:
         
     def __str__(self):
         return self.fullname
-
 
   
 train_1 = Train("Khorramabad", 1000 , False)
